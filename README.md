@@ -2,7 +2,7 @@
 
 A front-end recreation of a modern SaaS/agency landing page, built entirely from scratch in **vanilla HTML, CSS, and JavaScript** — no frameworks, no build step, no dependencies. Every animation (particle networks, starfield, scroll-driven reveals, carousels) is hand-written with the Canvas API and native JS.
 
-This project was built as a practice/study exercise in recreating a real-world site's structure, layout, and motion design using original code and assets.
+This project was built as a practice/study exercise in recreating a real-world site's structure, layout, and motion design using original code and assets. It is not affiliated with, endorsed by, or connected to Forwardsols, and it is not used commercially.
 
 ## Features
 

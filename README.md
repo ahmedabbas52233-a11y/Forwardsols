@@ -56,6 +56,16 @@ Built for modern evergreen browsers (Chrome, Firefox, Safari, Edge). Uses `-webk
 
 This is an independent, from-scratch recreation built for learning purposes: all code, assets, and copy variations are original. It is not affiliated with, and does not reuse any code or assets from, any real company or website.
 
+## Contributing
+
+Issues and pull requests are welcome. To get started:
+
+1. Fork the repo and create a branch from `main`.
+2. Open the pages in a browser and check your change on desktop and mobile widths.
+3. Open a pull request that explains what you changed and why.
+
+Not sure where to start? Open an issue describing what you would like to work on and I will help you scope it.
+
 ## License
 
 MIT. Feel free to use this as a reference or starting point for your own projects.

@@ -1,61 +1,60 @@
-# Forwardsols — Landing Page Recreation
+# Forwardsols: landing page recreation
 
-A front-end recreation of a modern SaaS/agency landing page, built entirely from scratch in **vanilla HTML, CSS, and JavaScript** — no frameworks, no build step, no dependencies. Every animation (particle networks, starfield, scroll-driven reveals, carousels) is hand-written with the Canvas API and native JS.
+A recreation of a SaaS and agency landing page in plain HTML, CSS and JavaScript. There are no frameworks, no build step and no dependencies. The particle network, starfield, scroll reveals and carousels are all drawn with the Canvas API or plain JavaScript.
 
-This project was built as a practice/study exercise in recreating a real-world site's structure, layout, and motion design using original code and assets.
+I built it to practise rebuilding a real site's layout and motion from scratch, using my own code and assets.
+
+**Live:** https://forwardsols.vercel.app
 
 ## Features
 
-- **Animated hero background** — a canvas-based particle network with drifting nodes, connecting lines, and cursor-repulsion physics
-- **Scroll-driven "About" reveal** — a heading that splits open vertically as you scroll, revealing paragraph text through the gap
-- **Preloader** — a starfield loading screen with a wordmark logo and animated progress bar
-- **Sticky crossfade transition** — a bracket/glow animation that fades in place into a starfield client-logos section (no separate scroll stop)
-- **Accessible navigation** — keyboard-operable mega-menus, a mobile slide-in drawer, skip-to-content link, and visible focus states
-- **Interactive components** — tabbed tech-stack grid, testimonial carousel, business-stats carousel with SVG dashboard mockups
-- **Contact form** — fully labeled for screen readers, with client-side submit handling
-- **Responsive design** — works down to mobile, with a dedicated hamburger nav
-- **Reduced-motion support** — every animation respects `prefers-reduced-motion`
-- **Performance-conscious** — canvases pause when scrolled off-screen or the tab is backgrounded, use spatial-grid partitioning for particle connections, and scale resolution with `devicePixelRatio`
+- **Hero background:** a canvas particle network. Nodes drift, link to their neighbours and move away from the cursor.
+- **About section:** the heading splits open as you scroll, and the paragraph shows through the gap.
+- **Preloader:** a starfield loading screen with the wordmark and a progress bar.
+- **Client logos:** a bracket and glow animation fades into a starfield section in place, with no extra scroll stop.
+- **Navigation:** mega menus that work with the keyboard, a slide-in drawer on mobile, a skip link and visible focus states.
+- **Components:** a tabbed tech-stack grid, a testimonial carousel, and a stats carousel with SVG dashboard mockups.
+- **Contact form:** every field is labelled for screen readers. Submitting is handled in the browser only.
+- **Reduced motion:** every animation checks `prefers-reduced-motion`.
+- **Performance:** canvases pause when they scroll out of view or the tab is hidden. Particle links use a spatial grid, so the lookup stays fast with many nodes, and canvas resolution follows `devicePixelRatio` (capped at 2).
 
 ## Tech stack
 
-- HTML5 (semantic markup, ARIA where needed)
-- CSS3 (custom properties, Grid, Flexbox, `clip-path`, `clamp()`)
-- Vanilla JavaScript (Canvas API, IntersectionObserver, no libraries)
+- HTML5 with ARIA where it is needed
+- CSS3: custom properties, Grid, Flexbox, `clip-path`, `clamp()`
+- JavaScript: Canvas API, IntersectionObserver, no libraries
 
-No npm install, no build tools — open `index.html` in a browser and it runs.
-
-## File structure
+## Files
 
 ```
 .
-├── index.html      # Markup
-├── styles.css      # All styling
-├── script.js       # All interactivity and canvas animations
+├── index.html    # Page shell
+├── render.js     # Builds the page body
+├── script.js     # Interactivity and canvas animations
+├── styles.css    # All styling
 └── README.md
 ```
 
-## Getting started
+## Run it locally
 
-Clone the repo and open the file directly, or serve it locally:
+Open `index.html` in a browser, or serve the folder:
 
 ```bash
-git clone <https://github.com/ahmedabbas52233-a11y/Forwardsols>
-cd <Forwardsols>
+git clone https://github.com/ahmedabbas52233-a11y/Forwardsols.git
+cd Forwardsols
 python3 -m http.server 8000
-# then visit http://localhost:8000
 ```
 
-All three files must stay in the same folder — `index.html` links to `styles.css` and `script.js` by relative path.
+Then visit http://localhost:8000. Keep all the files in the same folder, because `index.html` loads the others by relative path.
 
 ## Browser support
 
-Built for modern evergreen browsers (Chrome, Firefox, Safari, Edge). Uses `-webkit-` fallbacks for `backdrop-filter`, `background-clip: text`, and `user-select` for broader Safari support.
+Built for current Chrome, Firefox, Safari and Edge. `-webkit-` prefixes cover `backdrop-filter`, `background-clip: text` and `user-select` in Safari.
 
 ## Notes
 
-This is an independent, from-scratch recreation built for learning purposes — all code, assets, and copy variations are original. It is not affiliated with, and does not reuse any code or assets from, any real company or website.
+This is an independent recreation made for learning. All code, assets and copy are my own. It is not affiliated with any real company and does not reuse anyone else's code or assets.
 
 ## License
 
-MIT — feel free to use this as a reference or starting point for your own projects.
+MIT

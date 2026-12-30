@@ -453,6 +453,61 @@ testSec.addEventListener('mouseenter', () => { if (tAutoTimer) clearInterval(tAu
 testSec.addEventListener('mouseleave', () => restartTestAutoplay());
 
 /* ---------- contact form ---------- */
+/* ---------- footer: hands slide in, CONNECT NOW cursor on hover ---------- */
+(function initFooter() {
+  const footer = document.querySelector('footer');
+  const cc = document.getElementById('connectCursor');
+  if (!footer) return;
+  new IntersectionObserver((entries) => {
+    entries.forEach((en) => footer.classList.toggle('in-view', en.isIntersecting));
+  }, { threshold: 0.25 }).observe(footer);
+  if (!cc) return;
+  let x = 0, y = 0, cx = 0, cy = 0, active = false, raf = 0;
+  const tick = () => {
+    cx += (x - cx) * 0.2; cy += (y - cy) * 0.2;
+    cc.style.transform = `translate(${cx}px,${cy}px) scale(${active ? 1 : 0.4})`;
+    raf = (active || Math.abs(x - cx) > 0.5) ? requestAnimationFrame(tick) : 0;
+  };
+  footer.addEventListener('mousemove', (e) => {
+    x = e.clientX; y = e.clientY;
+    if (!active) { cx = x; cy = y; }
+    active = true; cc.classList.add('on');
+    if (!raf) raf = requestAnimationFrame(tick);
+  });
+  footer.addEventListener('mouseleave', () => { active = false; cc.classList.remove('on'); });
+})();
+
+/* Toast: top-right, dark, 5s auto-close, pause on hover, click to close */
+function showToast(message) {
+  const container = document.getElementById('toastContainer');
+  if (!container) return;
+  const toast = document.createElement('div');
+  toast.className = 'toast';
+  toast.setAttribute('role', 'status');
+  const icon = document.createElement('span');
+  icon.className = 'toast-icon';
+  icon.textContent = '✓';
+  const text = document.createElement('span');
+  text.textContent = message;
+  const bar = document.createElement('div');
+  bar.className = 'toast-progress';
+  toast.append(icon, text, bar);
+  container.appendChild(toast);
+
+  let remaining = 5000, started = Date.now(), timer = null;
+  const close = () => {
+    clearTimeout(timer);
+    toast.classList.add('leaving');
+    setTimeout(() => toast.remove(), 300);
+  };
+  const start = () => { started = Date.now(); timer = setTimeout(close, remaining); bar.style.animationPlayState = 'running'; };
+  const pause = () => { clearTimeout(timer); remaining -= Date.now() - started; bar.style.animationPlayState = 'paused'; };
+  toast.addEventListener('mouseenter', pause);
+  toast.addEventListener('mouseleave', start);
+  toast.addEventListener('click', close);
+  start();
+}
+
 const contactForm = document.getElementById('contactForm');
 contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
@@ -460,6 +515,7 @@ contactForm.addEventListener('submit', (e) => {
   const original = btn.textContent;
   btn.textContent = 'SENT ✓';
   btn.disabled = true;
+  showToast('Thanks! Your message has been sent.');
   setTimeout(() => { btn.textContent = original; btn.disabled = false; }, 2500);
 });
 
@@ -902,11 +958,10 @@ if (prefersReducedMotion) { drawStar(); stopStarLoop(); } else { startStarLoop()
 makeVisibilityAware(starCanvas, startStarLoop, stopStarLoop);
 
 /* ---------- cursor-follower ring: visible only over the carousel/"slide" sections ---------- */
-(function initSlideCursor(){
+(function initSiteCursor(){
   const cursor = document.getElementById('slideCursor');
   if (!cursor || prefersReducedMotion) return;
-  const zones = [document.getElementById('statsSec'), document.querySelector('.test-sec')].filter(Boolean);
-  let targetX = 0, targetY = 0, curX = 0, curY = 0, active = false, raf = null;
+  let targetX = -100, targetY = -100, curX = -100, curY = -100, raf = null;
 
   function onMove(e){
     targetX = e.clientX; targetY = e.clientY;
@@ -916,19 +971,8 @@ makeVisibilityAware(starCanvas, startStarLoop, stopStarLoop);
     curX += (targetX - curX) * 0.25;
     curY += (targetY - curY) * 0.25;
     cursor.style.transform = `translate(${curX}px, ${curY}px) translate(-50%,-50%)`;
-    raf = active ? requestAnimationFrame(loop) : null;
+    raf = requestAnimationFrame(loop);
   }
-  zones.forEach(zone => {
-    zone.addEventListener('mouseenter', (e) => {
-      active = true;
-      curX = targetX = e.clientX; curY = targetY = e.clientY;
-      cursor.classList.add('visible');
-      if (!raf) raf = requestAnimationFrame(loop);
-    });
-    zone.addEventListener('mouseleave', () => {
-      active = false;
-      cursor.classList.remove('visible');
-    });
-    zone.addEventListener('mousemove', onMove, { passive: true });
-  });
+  window.addEventListener('mousemove', onMove, { passive: true });
+  window.addEventListener('mouseenter', onMove, { passive: true });
 })();

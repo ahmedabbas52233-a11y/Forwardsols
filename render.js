@@ -33,21 +33,34 @@
         <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="mega-services">Services
           <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
         </button>
-        <div class="mega" id="mega-services">
+        <div class="mega mega-wide" id="mega-services">
           <div class="mega-col">
             <h4>Development</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Web &amp; Mobile</b><span>Custom builds</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>AI Integration</b><span>Smart automation</span></div></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>MERN Stack Development</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>AI Development Services</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Python-Django Stack</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>LAMP Stack Development</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>.NET Stack Development</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Rails: Ruby on Rails</b></div>
           </div>
           <div class="mega-col">
-            <h4>Growth</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>SEO</b><span>Organic visibility</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Paid Ads</b><span>Performance media</span></div></div>
+            <h4>AI &amp; Emerging Tech</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>AI-Monitoring &amp; Integration</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>AI Chatbot Development</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Chat GPT Integrations</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Machine Learning</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Blockchain</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Computer Vision</b></div>
           </div>
           <div class="mega-col">
-            <h4>Support</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Maintenance</b><span>Ongoing care</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Consulting</b><span>Strategy sessions</span></div></div>
+            <h4>Solutions &amp; Industries</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>E-Commerce Solution</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Hybrid Mobile Apps</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Healthcare IT Solutions</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Fintech Solutions</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Publishing &amp; Media</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Education Platforms</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Real Estate Tech</b></div>
           </div>
         </div>
       </div>
@@ -55,16 +68,33 @@
         <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="mega-marketing">Marketing
           <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
         </button>
-        <div class="mega mega-2col" id="mega-marketing">
+        <div class="mega mega-wide" id="mega-marketing">
           <div class="mega-col">
-            <h4>Channels</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Google Ads</b><span>Search &amp; display</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Social Media</b><span>Brand presence</span></div></div>
+            <h4>SEO</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Search Engine Optimization</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>SEO for Leads</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>SEO for Amazon</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>SEO for Walmart</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Local Search Optimization</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Landing Page Optimization</b></div>
           </div>
           <div class="mega-col">
-            <h4>Insights</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Analytics</b><span>Data reporting</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Local Search</b><span>Map visibility</span></div></div>
+            <h4>Advertising</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>PPC &amp; Ads</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Social Media Campaigning</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Facebook Lead Generation</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>B2B Advertisement</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Media Buying &amp; Advertisement</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Influencer Marketing</b></div>
+          </div>
+          <div class="mega-col">
+            <h4>Growth &amp; Marketplaces</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Brand Optimization</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>360 Lead Nurture</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Email Marketing</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Amazon Marketplace</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Walmart Marketplace</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Commerce Credibility</b></div>
           </div>
         </div>
       </div>
@@ -72,16 +102,30 @@
         <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="mega-biz">Business Servicing
           <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
         </button>
-        <div class="mega mega-2col" id="mega-biz">
+        <div class="mega mega-wide" id="mega-biz">
           <div class="mega-col">
-            <h4>Operations</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Custom Software</b><span>Streamlined tools</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Valuation Report</b><span>Free analysis</span></div></div>
+            <h4>Support Operations</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Call Center</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Customer Service</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Back Office</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Inbound Development</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Staffing</b></div>
           </div>
           <div class="mega-col">
-            <h4>Monitoring</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>Speed Test</b><span>Site performance</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><div><b>SEO Audit</b><span>Ranking review</span></div></div>
+            <h4>HR &amp; People</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Recruiting</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Benefits Consulting</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>HR Consulting</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>HR Outsourcing</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Corporate Training</b></div>
+          </div>
+          <div class="mega-col">
+            <h4>Strategy</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Consulting</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Business Consultants</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Change Management</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Strategy Development</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◆</span><b>Association Management</b></div>
           </div>
         </div>
       </div>
@@ -89,25 +133,25 @@
         <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="mega-about">About
           <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
         </button>
-        <div class="mega" id="mega-about">
+        <div class="mega mega-wide" id="mega-about">
           <div class="mega-col">
-            <h4>About Us</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>Who we are</b><span>Our story</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>Packages</b><span>Our offerings</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>Our Team</b><span>Meet us</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>Blogs</b><span>Insights &amp; updates</span></div></div>
+            <h4>Company</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>Who we are</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>Meet OUR LEAD</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>Our Team</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>We are hiring!</b></div>
           </div>
           <div class="mega-col">
-            <h4>Careers</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>Meet OUR LEAD</b><span>Our CEO</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>Portfolio</b><span>Our work</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>FAQs</b><span>Get answers</span></div></div>
+            <h4>Learn</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>How-It-Works</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>Packages</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>Courses</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>FAQs</b></div>
           </div>
           <div class="mega-col">
-            <h4>Values</h4>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>How it works</b><span>Our process</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>Courses</b><span>Our courses</span></div></div>
-            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><div><b>We are hiring!</b><span>Careers</span></div></div>
+            <h4>Work</h4>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>Portfolio</b></div>
+            <div class="mega-item"><span class="ic" aria-hidden="true">◇</span><b>Blogs</b></div>
           </div>
         </div>
       </div>
@@ -299,12 +343,12 @@
   <div class="wrap">
     <h2 class="method-sec-title">Our Methodologies</h2>
     <div class="method-visual">
-      <svg viewBox="0 0 1100 480" aria-hidden="true" class="method-svg">
-        <path class="method-track" d="M65,340 C245,340 285,10 550,10 C815,10 855,340 1035,340" stroke="#2c2c30" stroke-width="64" fill="none" stroke-linecap="round"/>
-        <path class="method-fill" id="methodFill" d="M65,340 C245,340 285,10 550,10 C815,10 855,340 1035,340" stroke="#e73a5a" stroke-width="82" fill="none" stroke-linecap="round" pathLength="100" stroke-dasharray="16 1000" stroke-dashoffset="16"/>
-        <circle cx="150" cy="318" r="3.5" fill="none" stroke="#fff"/><line x1="150" y1="318" x2="150" y2="360" stroke="#fff"/>
-        <circle cx="550" cy="10" r="7" fill="none" stroke="#fff" stroke-width="1.4"/>
-        <circle cx="945" cy="318" r="3.5" fill="none" stroke="#fff"/><line x1="945" y1="318" x2="945" y2="360" stroke="#fff"/>
+      <svg viewBox="0 0 1920 900" aria-hidden="true" class="method-svg">
+        <path class="method-track" d="M0,723 L156,723 C350,723 420,600 480,520 C600,360 700,60 958,60 C1216,60 1320,360 1440,520 C1500,600 1570,723 1764,723 L1920,723" stroke="#2d2d2d" stroke-width="90" fill="none" stroke-linecap="round"/>
+        <path class="method-fill" id="methodFill" d="M0,723 L156,723 C350,723 420,600 480,520 C600,360 700,60 958,60 C1216,60 1320,360 1440,520 C1500,600 1570,723 1764,723 L1920,723" stroke="#ef3c5e" stroke-width="115" fill="none" stroke-linecap="round" pathLength="100" stroke-dasharray="16 1000" stroke-dashoffset="16"/>
+        <circle cx="220" cy="690" r="6" fill="none" stroke="#fff"/><line x1="220" y1="690" x2="220" y2="800" stroke="#fff"/>
+        <circle cx="958" cy="60" r="12" fill="none" stroke="#fff" stroke-width="2.4"/>
+        <circle cx="1700" cy="690" r="6" fill="none" stroke="#fff"/><line x1="1700" y1="690" x2="1700" y2="800" stroke="#fff"/>
       </svg>
     </div>
     <div class="method-labels">
@@ -378,7 +422,7 @@
     <h2>Ready to Innovate with ForwardSols?</h2>
     <p>Complete the form, and our team will reach out to discuss how we can create custom software solutions to meet your business needs.</p>
     <a href="tel:+10000000000" class="phone-cta">📞 Contact Us Now</a>
-    <form id="contactForm">
+    <form id="contactForm" class="desktop-only-form">
       <div class="field">
         <label for="fullName" class="sr-only">Full name</label>
         <input type="text" id="fullName" name="fullName" placeholder="Full name" autocomplete="name" required>
@@ -413,6 +457,12 @@
 
 <footer>
   <div class="wrap">
+    <svg class="hand hand-left" viewBox="0 0 160 120" aria-hidden="true">
+      <path d="M0 78 H70 C78 78 82 70 90 66 L120 52 C128 48 136 56 130 62 L110 78 L146 78 C156 78 156 94 146 94 H108 C100 94 98 100 90 100 H0 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    </svg>
+    <svg class="hand hand-right" viewBox="0 0 160 120" aria-hidden="true">
+      <path d="M160 78 H90 C82 78 78 70 70 66 L40 52 C32 48 24 56 30 62 L50 78 L14 78 C4 78 4 94 14 94 H52 C60 94 62 100 70 100 H160 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    </svg>
     <div class="footer-top">
       <div class="connect-badge">CONNECT<br>NOW</div>
     </div>
@@ -439,7 +489,9 @@
   </div>
 </footer>
 
-<div class="slide-cursor" id="slideCursor" aria-hidden="true"></div>
+<div class="connect-cursor" id="connectCursor" aria-hidden="true">CONNECT<br>NOW</div>
+<div class="slide-cursor" id="slideCursor" aria-hidden="true"><span class="slide-cursor-dot"></span></div>
+<div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="false"></div>
 `;
 })();
 
